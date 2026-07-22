@@ -7,7 +7,7 @@
     },
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "postCreateCommand": "pip install -r adhd-os/requirements.txt && cd adhd-os && npm install --prefix adhd-os/dashboard/frontend 2>/dev/null || true",
+  "postCreateCommand": "pip install -r adhd-os/requirements.txt && npm install --prefix adhd-os/dashboard/frontend 2>/dev/null || true",
   "forwardPorts": [8000, 5173],
   "portsAttributes": {
     "8000": {
